@@ -1,0 +1,14 @@
+# 기사 원문과 분석 결과는 저작권 문제로 저장소에 포함하지 않습니다
+inputs/
+output/
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
